@@ -118,4 +118,10 @@ Where `<directory_path>` are the paths you specified in `config_cam_baseline.yam
 
 ### 9.  Examine plots
 
-Currently the diagnostics package should complete in ~15 minutes.  After it is finished, go to the directory 
+Currently the diagnostics package should complete in ~15 minutes.  After it is finished, go to the directory specified by the `cam_diag_plot_loc:` variable in the modified config (`config_cam_baseline.yaml`) file.  There you should see a newly created directory labeled:
+
+`<case_name>_vs_<baseline_case_name>`
+
+where `<case_name>` is the CAM run name specified in the `cam_case_name`config variable, and `<baseline_case_name>` is the CAM baseline case name specified in the `cam_baseline_case_name` config variable.  Inside there should be a collection of PNG files that look like this screenshot:
+
+   
