@@ -57,4 +57,65 @@ Although that looks like a lot of different variables, it should be noted that m
 
 `./run_diag --config-file config_cam_baseline.yaml`
 
+On your terminal screen, you should see output that looks like this:
 
+<pre>
+CAM diagnostics is starting...
+  Generating CAM time series files...
+         &#9633; time series for SWCF
+         &#9633; time series for LWCF
+         &#9633; time series for PSL
+         &#9633; time series for Q
+  ...CAM time series file generation has finished successfully.
+  Generating CAM time series files...
+         &#9633; time series for SWCF
+         &#9633; time series for LWCF
+         &#9633; time series for PSL
+         &#9633; time series for Q
+  ...CAM time series file generation has finished successfully.
+  Calculating CAM climatologies...
+         &#9633; climo calculation for SWCF
+         &#9633; climo calculation for LWCF
+         &#9633; climo calculation for PSL
+         &#9633; climo calculation for Q
+...CAM climatologies have been calculated successfully.
+  Calculating CAM climatologies...
+         &#9633; climo calculation for SWCF
+         &#9633; climo calculation for LWCF
+         &#9633; climo calculation for PSL
+         &#9633; climo calculation for Q
+...CAM climatologies have been calculated successfully.
+  Regridding CAM climatologies...
+         [&#9633;] regridding SWCF (known targets: 1)
+         [&#9633;] regridding LWCF (known targets: 1)
+         [&#9633;] regridding PSL (known targets: 1)
+         [&#9633;] regridding Q (known targets: 1)
+...CAM climatologies have been regridded successfully.
+  Generating lat/lon maps...
+         &#9633; lat/lon maps for SWCF
+         &#9633; lat/lon maps for LWCF
+         &#9633; lat/lon maps for PSL
+         &#9633; lat/lon maps for Q
+         &#9633; skipping lat/lon map for Q as it doesn't have only lat/lon dims.
+  ...lat/lon maps have been generated successfully.
+  Generating zonal mean plots...
+         &#9633; zonal mean plots for SWCF
+         &#9633; zonal mean plots for LWCF
+         &#9633; zonal mean plots for PSL
+         &#9633; zonal mean plots for Q
+Q has lev dimension.
+/glade/u/apps/dav/opt/python/3.7.5/gnu/8.3.0/pkg-library/20191211/lib/python3.7/site-packages/xarray/core/nanops.py:140: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis=axis, dtype=dtype)
+  ...Zonal mean plots have been generated successfully.
+CAM diagnostics has completed successfully. 
+</pre>
+
+There might also be messages that looks like this:
+
+`<directory_path> not found, making new directory`
+
+Where `<directory_path>` are the paths you specified in `config_cam_baseline.yaml`.  Specifically, this message will show up if the directory path you provided doesn't actually exist yet, in which case the diagnostics package will make the directory for you.
+
+### 9.  Examine plots
+
+Currently the diagnostics package should complete in ~15 minutes.  After it is finished, go to the directory 
