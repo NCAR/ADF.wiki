@@ -132,7 +132,7 @@ with the naming convention being:
 
 Where `<varname>` is the name of the CAM variable, `<season>` is the seasonal average (with "ANN" being the annual mean), and `<plot_type>` being the specific kind of plot (currently either a 2-D lat/lon map or a zonal mean plot). 
 
-The "Mean_LatLon" plots should like so:
+The "Mean_LatLon" plots should look like so:
 
 [[diag_example_images/PSL_DJF_Mean_LatLon.png]]
 
