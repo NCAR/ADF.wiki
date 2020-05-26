@@ -114,11 +114,11 @@ There might also be messages that looks like this:
 
 `<directory_path> not found, making new directory`
 
-Where `<directory_path>` are the paths you specified in `config_cam_baseline.yaml`.  Specifically, this message will show up if the directory path you provided doesn't actually exist yet, in which case the diagnostics package will make the directory for you.
+Where `<directory_path>` are the paths you specified in the config (`config_cam_baseline.yaml`) file.  Specifically, this message will show up if the directory path you provided doesn't actually exist yet, in which case the diagnostics package will make the directory for you.
 
 ### 9.  Examine plots
 
-Currently the diagnostics package should complete in ~15 minutes.  After it is finished, go to the directory specified by the `cam_diag_plot_loc` variable in the modified config (`config_cam_baseline.yaml`) file.  There you should see a newly created directory labeled:
+Currently the diagnostics package should complete in ~15 minutes.  After it is finished, go to the directory specified by the `cam_diag_plot_loc` variable in the modified config file.  There you should see a newly created directory labeled:
 
 `<case_name>_vs_<baseline_case_name>`
 
@@ -130,4 +130,18 @@ with the naming convention being:
 
 `<varname>_<season>_<plot_type>.png`
 
-Where `<varname>` is the name of the CAM variable, `<season>` is the seasonal average (with "ANN" being the annual mean), and `<plot_type>` being the specific kind of plot (currently either a 2-D lat/lon map or a zonal mean plot).   
+Where `<varname>` is the name of the CAM variable, `<season>` is the seasonal average (with "ANN" being the annual mean), and `<plot_type>` being the specific kind of plot (currently either a 2-D lat/lon map or a zonal mean plot). 
+
+The "Mean_LatLon" plots should like so:
+
+[[diag_example_images/PSL_DJF_Mean_LatLon.png]]
+
+Whereas for 2-D (e.g. surface) variables, the "Zonal_Mean" plots should look like this:
+
+[[diag_example_images/SWCF_JJA_Zonal_Mean.png]]
+
+and for 3-D variables (e.g. variables with vertical levels), the "Zonal_Mean" plots should look like this:
+
+[[diag_example_images/Q_ANN_Zonal_Mean.png]]
+
+If all looks OK, then congrats on successfully running a CAM vs. CAM comparison on Casper!  Feel free to create your own diagnostics config file, where you can add any variables and/or plotting scripts or routines that you see fit.  Good luck!
