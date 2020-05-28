@@ -107,7 +107,7 @@ Q has lev dimension.
 /glade/u/apps/dav/opt/python/3.7.5/gnu/8.3.0/pkg-library/20191211/lib/python3.7/site-packages/xarray/core/nanops.py:140: RuntimeWarning: Mean of empty slice
   return np.nanmean(a, axis=axis, dtype=dtype)
   ...Zonal mean plots have been generated successfully.
-CAM diagnostics has completed successfully. 
+CAM diagnostics has completed successfully.
 </pre>
 
 There might also be messages that looks like this:
@@ -124,7 +124,7 @@ Currently the diagnostics package should complete in ~15 minutes.  After it is f
 
 where `<case_name>` is the CAM run name specified in the `cam_case_name`config variable, and `<baseline_case_name>` is the CAM baseline case name specified in the `cam_baseline_case_name` config variable.  Inside there should be a collection of PNG files that look like this screenshot:
 
-[[diag_example_images/plot_directory_example_screenshot.png]]
+[[diag_example_images/directory_screenshot_example_2.png]]
 
 with the naming convention being:
 
