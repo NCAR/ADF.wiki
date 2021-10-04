@@ -34,8 +34,21 @@ If you have an troubles with any of the steps listed here then please post your 
    git rebase upstream/main
 ```
 
-Please note that you may also do a `git merge` if you feel more comfortable with that method.  If you run into any problems
-with either method then please create a discussion post that contains your message and someone will try and assist you.  
+Please note that you may also do a `git merge` if you feel more comfortable with that method.  
+
+If you then want to update your forked version on Github, then push your changes like so:
+
+rebase:
+```
+   git push -f
+```
+
+merge:
+```
+   git push
+```
+
+Of course, if you run into any problems with either method then please create a discussion post that contains your message and someone will try and assist you.  
 
 **3.  If applying a small change (e.g. ~10 lines), then go straight to step 4.  However, if applying a large (e.g. >100 lines) modification, then create a new branch:**
 
