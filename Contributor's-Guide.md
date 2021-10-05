@@ -4,9 +4,9 @@ If you have an troubles with any of the steps listed here then please post your 
 
 ## First steps
 
-1.  If dealing with a "bug", then please check the ADF discussions or DiscussCESM forums to make sure that your particular bug doesn't already have a solution (i.e. that it isn't user error).
+1.  If dealing with a "bug", then please check the [ADF discussions](https://github.com/NCAR/CAM_diagnostics/discussions) to make sure that your particular bug doesn't already have a solution (i.e. that it isn't user error).
 
-2.  Open an issue, and describe the bug or new feature you are planning to add.  Please all try to add any relevant labels that might relate to your issue (e.g. "bug", "plotting", "config files").  Please note that you can add more than one label, so add as many as you think apply.  Finally, if you are planning to commit the bug fix or feature yourself then please add yourself as the "Assignee".  Otherwise just leave that field blank.
+2.  Open an [issue](https://github.com/NCAR/CAM_diagnostics/issues/new), and describe the bug or new feature you are planning to add.  Please all try to add any relevant labels that might relate to your issue (e.g. "bug", "plotting", "config files").  Please note that you can add more than one label, so add as many as you think apply.  Finally, if you are planning to commit the bug fix or feature yourself then please add yourself as the "Assignee".  Otherwise just leave that field blank.
 
 ## Setting up your local git environment (these steps will likely only need to be done once):
 
