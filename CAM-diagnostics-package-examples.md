@@ -114,7 +114,11 @@ There might also be messages that looks like this:
 
 `<directory_path> not found, making new directory`
 
-Where `<directory_path>` are the paths you specified in the config (`config_cam_baseline.yaml`) file.  Specifically, this message will show up if the directory path you provided doesn't actually exist yet, in which case the diagnostics package will make the directory for you.
+Where `<directory_path>` are the paths you specified in the config (`config_cam_baseline.yaml`) file.  Specifically, this message will show up if the directory path you provided doesn't actually exist yet, in which case the diagnostics package will make the directory for you.  Finally you might also see a bunch of messages like this:
+
+`Interpolation point out of data bounds encountered`
+
+Feel free to ignore those for now (they are coming from a GeoCAT call, but the final output will be OK). 
 
 ### 9.  Examine plots
 
