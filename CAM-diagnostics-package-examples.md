@@ -6,11 +6,11 @@ Casper is NCAR's main data analysis and visualization machine, and thus a likely
 
 ### 1.  Clone the diagnostics package, if you haven't already:
 
-`git clone https://github.com/NCAR/CAM_diagnostics` 
+`git clone https://github.com/NCAR/ADF` 
 
 ### 2.  Load python 3.7 (other python versions should work, but are not currently tested):
 
-`module load python/3.7.5`
+`module load python/3.7.12`
 
 ### 3.  Load the NetCDF Operators:
 
