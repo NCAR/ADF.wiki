@@ -55,7 +55,7 @@ Although that looks like a lot of different variables, it should be noted that m
 
 ### 8.  Run the diagnostics package:
 
-`./run_diag --config-file config_cam_baseline.yaml`
+`./run_adf_diag config_cam_baseline.yaml`
 
 On your terminal screen, you should see output that looks like this:
 
