@@ -63,6 +63,7 @@ During development you may find that you want to run your ADF script without run
 
 ```
 #Import standard python modules
+import os
 import os.path
 import sys
 
