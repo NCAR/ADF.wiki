@@ -67,7 +67,7 @@ import os.path
 import sys
 
 #Determine local directory path:
-local_path = os.path.dirname(os.path.abspath(__file__))
+local_path = os.path.abspath(os.curdir)
 
 #set path to ADF lib:
 lib_path = os.path.join(local_path,"lib")
