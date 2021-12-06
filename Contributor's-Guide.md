@@ -4,9 +4,9 @@ If you have an troubles with any of the steps listed here then please post your 
 
 ## First steps
 
-1.  If dealing with a "bug", then please check the [ADF discussions](https://github.com/NCAR/CAM_diagnostics/discussions) to make sure that your particular bug doesn't already have a solution (i.e. that it isn't user error).
+1.  If dealing with a "bug", then please check the [ADF discussions](https://github.com/NCAR/ADF/discussions) to make sure that your particular bug doesn't already have a solution (i.e. that it isn't user error).
 
-2.  Open an [issue](https://github.com/NCAR/CAM_diagnostics/issues/new), and describe the bug or new feature you are planning to add.  Please all try to add any relevant labels that might relate to your issue (e.g. "bug", "plotting", "config files").  Please note that you can add more than one label, so add as many as you think apply.  Finally, if you are planning to commit the bug fix or feature yourself then please add yourself as the "Assignee".  Otherwise just leave that field blank.
+2.  Open an [issue](https://github.com/NCAR/ADF/issues/new/choose), and describe the bug or new feature you are planning to add by selecting the relevant template.  Please try to add any relevant labels that might relate to your issue (e.g. "bug", "plotting", "config files").  Please note that you can add more than one label, so add as many as you think apply.  Finally, if you are planning to commit the bug fix or feature yourself then please add yourself as the "Assignee".  Otherwise just leave that field blank.
 
 3.  If adding a new python script to the ADF, then it might also help to follow these [instructions](https://github.com/NCAR/ADF/wiki/ADF-python-API) for linking your python script to the ADF.
 
@@ -19,7 +19,7 @@ If you have an troubles with any of the steps listed here then please post your 
 **3.  Add the NCAR repo as a remote to your locally cloned fork:**
 
 ```
-   git remote add upstream https://github.com/NCAR/CAM_diagnostics.git
+   git remote add upstream https://github.com/NCAR/ADF.git
 ```
 
 ## Committing code
