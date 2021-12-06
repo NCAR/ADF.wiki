@@ -114,7 +114,13 @@ where `<message>` is a short descriptor or sentence stating what the commits are
 
  [[workflow_images/compare_forks_link.png]]
 
-**4.  You should now see two new pull down boxes (to the right of an arrow).  Using those pull down boxes, select your fork (which should be `<username>/ADF`).  Then select the branch which contains the new commits.**
+**4.  You should now see two new pull down boxes (to the right of an arrow).  Using those pull down boxes, select your fork (which should be `<username>/ADF`):**
+
+  [[workflow_images/fork_repo_dropdown.png]]
+
+  **Then select the branch which contains the new commits:**
+
+  [[workflow_images/fork_branch_dropdown.png]]
 
 **5. You should then see a list of all the different modifications.  If they generally look correct to you, then click the "Create pull request" button.**
 
