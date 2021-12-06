@@ -104,13 +104,19 @@ where `<message>` is a short descriptor or sentence stating what the commits are
 
 **1.  Go to the NCAR ADF repo, and click on the "Pull requests" tab.**  
 
+ [[workflow_images/ADF_PR_tab_circle.png]]
+
 **2.  There, you should see a "New pull request" button, which you should click.**
+
+ [[workflow_images/new_PR_button.png]]
 
 **3.  On the new "Compare changes" page, you should see a "compare across forks" link, which you should click.**
 
 **4.  You should now see two new pull down boxes (to the right of an arrow).  Using those pull down boxes, select your fork (which should be `<username>/ADF`).  Then select the branch which contains the new commits.**
 
 **5. You should then see a list of all the different modifications.  If they generally look correct to you, then click the "Create pull request" button.**
+
+[[workflow_images/create_PR_button.png]]
 
 **6.  A new page should appear.  In this text box add the title of your Pull request, along with text describing its purpose.  If there is an associated issue, then please add the text:**
 
