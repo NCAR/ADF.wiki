@@ -20,11 +20,11 @@ Casper is NCAR's main data analysis and visualization machine, and thus a likely
 
 `ncar_pylib`
  
-### 5.  Find and open the `config_cam_baseline.yaml` config file:
+### 5.  Find and open the `config_cam_baseline_example.yaml` config file:
 
 ```
-cd CAM_diagnostics
-<open> config_cam_baseline.yaml
+cd ADF
+<open> config_cam_baseline_example.yaml
 ```
 
 where `<open>` is a place-holder for whatever text editor you prefer (vim, emacs, nano, etc.).
@@ -55,7 +55,7 @@ Although that looks like a lot of different variables, it should be noted that m
 
 ### 8.  Run the diagnostics package:
 
-`./run_adf_diag config_cam_baseline.yaml`
+`./run_adf_diag config_cam_baseline_example.yaml`
 
 On your terminal screen, you should see output that looks like this:
 
@@ -114,7 +114,7 @@ There might also be messages that looks like this:
 
 `<directory_path> not found, making new directory`
 
-Where `<directory_path>` are the paths you specified in the config (`config_cam_baseline.yaml`) file.  Specifically, this message will show up if the directory path you provided doesn't actually exist yet, in which case the diagnostics package will make the directory for you.  Finally you might also see a bunch of messages like this:
+Where `<directory_path>` are the paths you specified in the config (`config_cam_baseline_example.yaml`) file.  Specifically, this message will show up if the directory path you provided doesn't actually exist yet, in which case the diagnostics package will make the directory for you.  Finally you might also see a bunch of messages like this:
 
 `Interpolation point out of data bounds encountered`
 
