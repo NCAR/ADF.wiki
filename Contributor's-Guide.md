@@ -22,7 +22,7 @@ If you have an troubles with any of the steps listed here then please post your 
    git remote add upstream https://github.com/NCAR/ADF.git
 ```
 
-## Committing code / Updating your fork
+## Updating your code with changes from the repo
 
 **1.  Fetch the latest version of the NCAR repo:**
 
@@ -52,7 +52,9 @@ merge:
 
 Of course, if you run into any problems with either method then please create a discussion post that contains your message and someone will try and assist you.  
 
-**3.  If applying a small change (e.g. ~10 lines), then go straight to step 4.  However, if applying a large (e.g. >100 lines) modification, then create a new branch:**
+## Committing code 
+
+**1.  If applying a small change (e.g. ~10 lines), then go straight to step 4.  However, if applying a large (e.g. >100 lines) modification, then create a new branch:**
 
 ```
    git checkout -b cool_new_feature
@@ -64,9 +66,9 @@ where `cool_new_feature` is an example branch name (you can use any name you wan
    git push -u origin cool_new_feature
 ```
 
-**4.  Apply your code modifications and/or script additions, and perform at least one test making sure that your modifications works as expected.** 
+**2.  Apply your code modifications and/or script additions, and perform at least one test making sure that your modifications works as expected.** 
 
-**5.  Add all the files that you want to commit.  There are multiple ways to do this, but one of the safer ways is to first check your status:**
+**3.  Add all the files that you want to commit.  There are multiple ways to do this, but one of the safer ways is to first check your status:**
 
 ```
    git status
@@ -86,7 +88,7 @@ Where `awesome_script.py` should be replaced with whatever your file name is.  D
 
 You can then type `git status` again, at which point all of the files you added should be "staged" for commit.
 
-**6.  Commit your changes to your local branch:**
+**4.  Commit your changes to your local branch:**
 
 ```
    git commit -m "<message>"
@@ -94,7 +96,7 @@ You can then type `git status` again, at which point all of the files you added 
 
 where `<message>` is a short descriptor or sentence stating what the commits are for, e.g. "Fixed color bar bug" or "Added significance hatching".
 
-**7.  Push your committed changes to your fork:**
+**5.  Push your committed changes to your fork:**
 
 ```
    git push
