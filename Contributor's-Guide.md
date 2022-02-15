@@ -22,7 +22,7 @@ If you have an troubles with any of the steps listed here then please post your 
    git remote add upstream https://github.com/NCAR/ADF.git
 ```
 
-## Committing code
+## Committing code / Updating your fork
 
 **1.  Fetch the latest version of the NCAR repo:**
 
