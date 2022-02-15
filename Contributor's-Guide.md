@@ -36,7 +36,7 @@ If you have an troubles with any of the steps listed here then please post your 
    git rebase upstream/main
 ```
 
-Please note that you may also do a `git merge` if you feel more comfortable with that method.  
+Please note that you may also do a `git merge upstream/main` if you feel more comfortable with that method.  
 
 If you then want to update your forked version on Github, then push your changes like so:
 
