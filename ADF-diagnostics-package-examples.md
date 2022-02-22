@@ -8,19 +8,23 @@ Casper is NCAR's main data analysis and visualization machine, and thus a likely
 
 `git clone https://github.com/NCAR/ADF` 
 
-### 2.  Load python 3.7 (other python versions should work, but are not currently tested):
-
-`module load python/3.7.5`
-
-### 3.  Load the NetCDF Operators:
+### 2.  Load the NetCDF Operators:
 
 `module load nco`
 
-### 4.  Load the Main NCAR python libraries:
+### 3. Load CISL's conda/python/NCL environment 
 
-`ncar_pylib`
+`module load conda/latest`
+If this gives an error due to incompatibility, use `module unload` with the problem packages
+
+`conda activate npl`
+
+
+Note this is changed from the previous (`module load python/3.7.5`  `ncar_pylib` ) due to changes with the CISL machines.
  
-### 5.  Configure settings
+
+
+### 4.  Configure settings
 
 All run-time settings are in `config_cam_baseline_example.yaml`. We recommend you copy this file to another name that can be modified for different invocations.  This example uses `config_example_mine.yaml`
 
@@ -32,7 +36,7 @@ cp config_cam_baseline_example.yaml config_example_mine.yaml
 
 where `<open>` is a place-holder for whatever text editor you prefer (vim, emacs, nano, etc.).
 
-### 7.  In the file, there are several variables that **must** be set.  They are (in order of appearance in the file):
+### 5.  In the file, there are several variables that **must** be set.  They are (in order of appearance in the file):
 
 In `diag_basic_info` config group:
 * `cam_case_name:`           The name of the CAM run (case) that you are analyzing.
@@ -56,7 +60,7 @@ In `diag_cam_baseline_climo` config group:
 
 Although that looks like a lot of different variables, it should be noted that many of them will likely only need to be set once (e.g. directories where diagnostic output files are stored), and so subsequent CAM diagnostic runs will likely require less modifications.
 
-### 8.  Run the diagnostics package:
+### 6.  Run the diagnostics package:
 
 `./run_adf_diag --config-file config_example_mine.yaml`
 
@@ -119,7 +123,7 @@ There might also be messages that looks like this:
 
 Where `<directory_path>` are the paths you specified in the config (`config_cam_baseline_example.yaml`) file.  Specifically, this message will show up if the directory path you provided doesn't actually exist yet, in which case the diagnostics package will make the directory for you.
 
-### 9.  Examine plots
+### 7.  Examine plots
 
 Currently the diagnostics package should complete in ~15 minutes.  After it is finished, go to the directory specified by the `cam_diag_plot_loc` variable in the modified config file.  There you should see a newly created directory labeled:
 
