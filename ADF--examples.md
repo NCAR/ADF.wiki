@@ -8,19 +8,20 @@ Casper is NCAR's main data analysis and visualization machine, and thus a likely
 
 `git clone https://github.com/NCAR/ADF` 
 
-### 2.  Load python 3.7 (other python versions should work, but are not currently tested):
-
-`module load python/3.7.12`
-
-### 3.  Load the NetCDF Operators:
+### 2.  Load the NetCDF Operators:
 
 `module load nco`
 
-### 4.  Load the Main NCAR python libraries:
+### 3. Load CISL's conda/python/NCL environment 
 
-`ncar_pylib`
+`module load conda/latest`
+If this gives an error due to incompatibility, use `module unload` with the problem packages
+
+`conda activate npl`
+
+Note this is changed from the previous (`module load python/3.7.5`  `ncar_pylib` ) due to changes with the CISL machines.
  
-### 5.  Find and open the `config_cam_baseline_example.yaml` config file:
+### 4.  Find and open the `config_cam_baseline_example.yaml` config file:
 
 ```
 cd ADF
@@ -29,31 +30,30 @@ cd ADF
 
 where `<open>` is a place-holder for whatever text editor you prefer (vim, emacs, nano, etc.).
 
-### 7.  In the file, there are several variables that **must** be set.  They are (in order of appearance in the file):
+### 5.  In the file, there are several variables that **must** be set.  They are (in order of appearance in the file):
 
 In `diag_basic_info` config group:
-* `cam_case_name:`           The name of the CAM run (case) that you are analyzing.
-* `cam_climo_loc:`           Location where the CAM climatology (climo) files will be saved.
-* `cam_baseline_case_name:`  The name of the CAM run (case) that you are comparing against.
-* `cam_baseline_climo_loc:`  Location where the baseline CAM climatology (climo) files will be saved.
 * `cam_regrid_loc:`          Location where regridded CAM climo files will be saved.
 * `cam_diag_plot_loc:`       Location where the diagnostics plots and figures will be saved.
 
 In `diag_cam_climo` config group:
+* `cam_case_name:` The name of the CAM run (case) that you are analyzing.
 * `cam_hist_loc:`  Location of the actual CAM history files you are analyzing.
+* `cam_climo_loc:` Location where the CAM climatology (climo) files will be saved.
 * `start_year:`    First CAM year to include in diagnostics.
 * `end_year:`      Last CAM year to include in diagnostics.
 * `cam_ts_loc:`    Location where the CAM time-series files will be saved.
 
 In `diag_cam_baseline_climo` config group:
 * `cam_hist_loc:`  Location of the actual CAM baseline history files being compared against.
+* `cam_climo_loc:` Location where the CAM baseline climatology (climo) files will be saved.
 * `start_year:`    First CAM baseline year to include in diagnostics.
 * `end_year:`      Last CAM baseline year to include in diagnostics.
 * `cam_ts_loc:`    Location where the CAM baseline time-series files will be saved.
 
 Although that looks like a lot of different variables, it should be noted that many of them will likely only need to be set once (e.g. directories where diagnostic output files are stored), and so subsequent CAM diagnostic runs will likely require less modifications.
 
-### 8.  Run the diagnostics package:
+### 6.  Run the diagnostics package:
 
 `./run_adf_diag config_cam_baseline_example.yaml`
 
@@ -120,7 +120,7 @@ Where `<directory_path>` are the paths you specified in the config (`config_cam_
 
 Feel free to ignore those for now (they are coming from a GeoCAT call, but the final output will be OK). 
 
-### 9.  Examine plots
+### 7.  Examine plots
 
 Currently the diagnostics package should complete in ~15 minutes.  After it is finished, go to the directory specified by the `cam_diag_plot_loc` variable in the modified config file.  There you should see a newly created directory labeled:
 
