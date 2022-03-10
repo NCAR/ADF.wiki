@@ -19,13 +19,16 @@ If this gives an error due to incompatibility, use `module unload` with the prob
 
 `conda activate npl`
 
-Note this is changed from the previous (`module load python/3.7.5`  `ncar_pylib` ) due to changes with the CISL machines.
+Note this is changed from the previous (`module load python/3.7.12`  `ncar_pylib` ) due to changes with the CISL machines.
  
-### 4.  Find and open the `config_cam_baseline_example.yaml` config file:
+### 4.  Configure settings
+
+All run-time settings are in `config_cam_baseline_example.yaml`. We recommend you copy this file to another name that can be modified for different invocations.  This example uses `config_example_mine.yaml`
 
 ```
 cd ADF
-<open> config_cam_baseline_example.yaml
+cp config_cam_baseline_example.yaml config_example_mine.yaml
+<open> config_example_mine.yaml
 ```
 
 where `<open>` is a place-holder for whatever text editor you prefer (vim, emacs, nano, etc.).
@@ -55,7 +58,7 @@ Although that looks like a lot of different variables, it should be noted that m
 
 ### 6.  Run the diagnostics package:
 
-`./run_adf_diag config_cam_baseline_example.yaml`
+`./run_adf_diag config_example_mine.yaml`
 
 On your terminal screen, you should see output that looks like this:
 
