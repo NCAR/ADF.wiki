@@ -1,6 +1,6 @@
 # Running a CAM vs CAM comparison on Casper
 
-Casper is NCAR's main data analysis and visualization machine, and thus a likely location where one would want to run diagnostics.  This package is always tested on Casper before any code modifications are accepted, and so should thus always work on Casper out of the box.  Additional information on the Casper system, including access and computer time accounting, can be found online [here](https://www2.cisl.ucar.edu/resources/computational-systems/casper).
+Casper is NCAR's main data analysis and visualization machine, and thus a likely location where one would want to run diagnostics.  This package is always tested on Casper before any code modifications are accepted, and so should thus always work on Casper out of the box.  Additional information on the Casper system, including access and computer time accounting, can be found online [here](https://arc.ucar.edu/knowledge_base/70549550).
 
 ## Steps to run diagnostics on Casper:
 
