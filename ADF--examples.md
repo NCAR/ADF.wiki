@@ -48,6 +48,7 @@ In `diag_cam_climo` config group:
 * `cam_ts_loc:`    Location where the CAM time-series files will be saved.
 
 In `diag_cam_baseline_climo` config group:
+* `cam_case_name:` The name of the CAM baseline run (case) that you are going to compare against.
 * `cam_hist_loc:`  Location of the actual CAM baseline history files being compared against.
 * `cam_climo_loc:` Location where the CAM baseline climatology (climo) files will be saved.
 * `start_year:`    First CAM baseline year to include in diagnostics.
