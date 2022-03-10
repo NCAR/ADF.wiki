@@ -8,5 +8,5 @@ Welcome to the ADF diagnostics wiki.  Here you can find examples for running and
 
 ## ADF diagnostics workflow examples:
 
-* [CAM vs. CAM comparison on Casper](https://github.com/NCAR/ADF/wiki/ADF-diagnostics-package-examples#running-a-cam-vs-cam-comparison-on-casper)
+* [CAM vs. CAM comparison on Casper](https://github.com/NCAR/ADF/wiki/ADF--examples#running-a-cam-vs-cam-comparison-on-casper)
 
