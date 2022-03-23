@@ -6,7 +6,7 @@ Welcome to the ADF diagnostics wiki.  Here you can find examples for running and
 
 * [ADF API instructions for python scripts](https://github.com/NCAR/ADF/wiki/ADF-python-API)
 
-## ADF diagnostics workflow examples:
+## ADF tutorial and workflow examples:
 
-* [CAM vs. CAM comparison on Casper](https://github.com/NCAR/ADF/wiki/ADF--examples#running-a-cam-vs-cam-comparison-on-casper)
+* [Running ADF on Casper: how to do a model to model comparison](https://github.com/NCAR/ADF/wiki/ADF--examples#running-a-cam-vs-cam-comparison-on-casper)
 
