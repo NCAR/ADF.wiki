@@ -13,13 +13,12 @@ Casper is NCAR's main data analysis and visualization machine, and thus a likely
 `module load nco`
 
 ### 3. Load CISL's conda/python/NCL environment 
+`module unload python` 
 
 `module load conda/latest`
-If this gives an error due to incompatibility, use `module unload` with the problem packages
 
 `conda activate npl`
 
-Note this is changed from the previous (`module load python/3.7.12`  `ncar_pylib` ) due to changes with the CISL machines.
  
 ### 4.  Configure settings
 
