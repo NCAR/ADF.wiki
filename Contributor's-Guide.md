@@ -12,7 +12,9 @@ If you have an troubles with any of the steps listed here then please post your 
 
 ## Setting up your local git environment (these steps will likely only need to be done once):
 
-**1.  Make a fork of the repo.**
+**1.  Make a fork of the ADF repo.**
+
+Instructions for how to make a fork on Github in general can be found online [here](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository).  Just replace the example "Spoon-Knife repo with the ADF.
 
 **2.  Clone your fork to your local system:**
 
