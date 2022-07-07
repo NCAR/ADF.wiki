@@ -14,8 +14,12 @@ If you have an troubles with any of the steps listed here then please post your 
 
 **1.  Make a fork of the repo.**
 
-**2.  Clone your fork to your local system.**
+**2.  Clone your fork to your local system:**
 
+```
+   git clone https://github.com/<GitHub userid>/ADF
+   cd ADF
+```
 **3.  Add the NCAR repo as a remote to your locally cloned fork:**
 
 ```
