@@ -49,6 +49,40 @@ basic_info_dict = adf.read_config_var("diag_basic_info")
 html_logical = adf.read_config_var("create_html", conf_dict=basic_info_dict)
 ```
 
+## Adding script outputs to the generated ADF website
+
+If your script creates either an image file (.e.g a png file of a plot) or a Pandas Data frame, then those results can be added to the auto-generated website created during an ADF run.  You simply have to call the following somewhere in your script:
+
+`adf.add_website_data(web_data, web_name, case_name)`
+
+Where `web_data` is the path to an image file or a pandas dataframe, `web_name` is the "name" of the plot, which is usually either the variable being plotted or the name of the case being analyzed, and `case_name`, which is again the case name, or another dataset being analyzed.  Additional optional inputs are:
+
+* category  ->  The "category" under which the plot or table will be included.  If not present it will try to find the category in the defaults file for the given `web_name`, and if that doesn't work will simply default to `no category yet`.
+
+* season ->  The season under which this particular plot or table should be included.  If not present then it is assumed the plot needs no seasonal separation on the website.
+
+* plot_type ->  The "type" of plot/table under which the figure should be included.  If not present then it will be included under the `Special` type.
+
+* multi_case ->  Logical which tells the website whether or not this particular plot or table can include multiple cases in the same figure.  If this is set to `True` then `case_name` can also be set to `None`, in which case the plot or table will be included under a "multi-case" section.
+
+For example, let's say I have a script that makes contour maps over North America for a given variable and season.  I could add those plots to the ADF website by doing the following:
+
+```
+plot_path = "/path/to/NA_contour_map.png" #Could also be a "Pathlib" object.
+variable  = "TS" #Plotting surface temperature, note that TS already has a category listed in "lib/adf_variable_defaults.yaml"
+season    = "JJA" #Plot is for the June-July-August season
+case      = adf.adf.get_baseline_info("cam_case_name") #Analyzing the baseline case
+
+adf.add_website_data(plot_path, variable, case, season=season, plot_type="NA_contour_map")
+
+```
+
+Similarly, if I had a script that generated a pandas dataframe (called `table_df`) that contained the moisture budget values for all of the ADF test cases, then I could add it to the website by doing the following:
+
+`adf.add_website_data(table_df, "Moisture Budget", None, plot_type="Budget Tables", multi_case=True)`
+
+which will then add a link to a rendered table under the `multi-case` website section.
+
 ## Adding debug output to your script
 
 If you have print statements in your script that you believe are useful for debugging, but which probably shouldn't be output during normal runs, then you can use the ADF's `debug_log` method, which can be used in your script like so:
