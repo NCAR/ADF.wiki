@@ -49,6 +49,17 @@ basic_info_dict = adf.read_config_var("diag_basic_info")
 html_logical = adf.read_config_var("create_html", conf_dict=basic_info_dict)
 ```
 
+### Using the adf.data module
+The ADF object has additional convenience methods provided by the `data` module (in `lib/adf_dataset.py`). The methods provide some shortcuts for common I/O tasks used in analysis and plotting scripts. It also unifies distinction between comparisons with observations and model simulations; they are both considered "reference" data by the data module. Separate methods are provided for accessing reference data and test-case data. There are a number of methods provided, but some of the most common ones are:
+- `adf.data.load_timeseries_da(case_name, variable_name)` returns an Xarray DataArray from the time series file.
+- `adf.data.load_reference_timeseries_da(variable_name)` returns a DataArray for the reference data time series (not no case name required)
+- `adf.data.load_climo_da(case_name, variable_name)` returns a DataArray for the climatology
+- `adf.data.load_reference_climo_da(case_name, variable_name)` returns a DataArray for reference climatology; it does need the case name, but that can be obtained by `adf.data.ref_labels[variable_name]`
+
+Similar functions for regridded files are also provided, as are methods for getting Datasets instead of DataArrays, or for getting the paths to files.
+
+See the module source for details. The included plotting scripts are being converted to use these methods (e.g., `plotting/zonal_mean.py`). Refactoring to use these methods results in substantially shorter plotting scripts 
+
 ## Adding script outputs to the generated ADF website
 
 If your script creates either an image file (.e.g a png file of a plot) or a Pandas Data frame, then those results can be added to the auto-generated website created during an ADF run.  You simply have to call the following somewhere in your script:
